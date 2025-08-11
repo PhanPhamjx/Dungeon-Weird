@@ -1,2 +1,2 @@
 # Dungeon-Weird
-Side project about lonelu hero in the dungeon
+Side project about a lonely hero in the dungeon
